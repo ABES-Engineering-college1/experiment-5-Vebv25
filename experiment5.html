@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <h2 style="text-align:center;">Student Registration Form</h2>
+
+  <form action="submit.html" method="post">
+    <table align="center" cellpadding="8" cellspacing="0" border="1" width="600">
+      <tr>
+        <td>Full Name:</td>
+        <td><input type="text" name="fullname" placeholder="Enter your full name" required></td>
+      </tr>
+
+      <tr>
+        <td>Email:</td>
+        <td><input type="email" name="email" placeholder="Enter valid email address" required></td>
+      </tr>
+
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" name="password" placeholder="Enter password" required></td>
+      </tr>
+
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <input type="radio" name="gender" value="male"> Male
+          <input type="radio" name="gender" value="female"> Female
+          <input type="radio" name="gender" value="other"> Other
+        </td>
+      </tr>
+
+      <tr>
+        <td>Course:</td>
+        <td>
+          <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="bsc">B.Sc</option>
+            <option value="mca">MCA</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Contact No:</td>
+        <td><input type="tel" name="contact" placeholder="Enter phone number" required></td>
+      </tr>
+
+      <tr>
+        <td>Address:</td>
+        <td><textarea name="address" rows="4" cols="30" placeholder="Enter your address" required></textarea></td>
+      </tr>
+
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Register">
+          <input type="reset" value="Clear">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+  <p style="text-align:center; font-size:14px; margin-top:20px;">© 2025 Student Registration Portal</p>
+
+  <h3>Outcome</h3>
+  <ul>
+    <li>Successfully created a <b>Student Registration Form</b> using only HTML.</li>
+    <li>Applied <b>form attributes:</b> method, action, placeholder, required.</li>
+    <li>Implemented <b>email validation</b> using <code>type="email"</code>.</li>
+    <li>Learned to design a <b>structured form</b> without CSS.</li>
+  </ul>
+
+</body>
+</html>
